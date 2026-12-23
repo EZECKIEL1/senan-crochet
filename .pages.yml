@@ -1,0 +1,35 @@
+media:
+  - name: photos-realisations
+    label: Photos des réalisations
+    input: images/publications
+    output: images/publications
+    categories: [image]
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 8MB
+
+content:
+  - name: realisations
+    label: Réalisations
+    type: file
+    path: content/creations.json
+    list: true
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+        required: true
+      - name: images
+        label: Photos
+        type: image
+        required: true
+        options:
+          media: photos-realisations
+          multiple:
+            max: 8
+          unique: true
+          extensions: [jpg, jpeg, png, webp]

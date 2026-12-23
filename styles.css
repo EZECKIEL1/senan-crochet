@@ -493,6 +493,39 @@ section { padding: 90px 0; }
 
 .carte-produit[hidden] { display: none; }
 
+.carte-publication .publication-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 4px;
+}
+
+.carte-publication .publication-images .voir-produit {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #EFE6DB;
+}
+
+.carte-publication .publication-images .voir-produit:only-child {
+  aspect-ratio: 4 / 5;
+  grid-column: 1 / -1;
+}
+
+.carte-publication .publication-images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carte-publication .description {
+  margin: 10px 0 0;
+  color: #6B584E;
+  font-size: 0.92rem;
+  white-space: pre-line;
+}
+
+.statut-publications:empty { display: none; }
+
 /* ---------- Bandeau savoir-faire ---------- */
 
 .savoir-faire {
