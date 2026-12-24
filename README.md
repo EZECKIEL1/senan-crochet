@@ -8,9 +8,9 @@ Les réalisations et leurs images sont stockées dans le dépôt GitHub. Pages C
 
 ### Configuration initiale
 
-1. Connectez-vous à [Pages CMS](https://app.pagescms.org) avec le compte GitHub autorisé à gérer le dépôt `EZECKIEL1/senan_shop`.
+1. Connectez-vous à [Pages CMS](https://app.pagescms.org) avec le compte GitHub autorisé à gérer le dépôt `EZECKIEL1/senan-crochet`.
 2. À la première connexion, installez/autorisez l’application GitHub Pages CMS pour ce dépôt.
-3. Ouvrez [Senan Shop dans Pages CMS](https://app.pagescms.org/github/EZECKIEL1/senan_shop) et sélectionnez la branche `main`.
+3. Ouvrez [Senan Crochet dans Pages CMS](https://app.pagescms.org/github/EZECKIEL1/senan-crochet) et sélectionnez la branche `main`.
 4. Vérifiez que la collection **Réalisations** est disponible.
 
 Pages CMS contrôle l’accès via GitHub et les permissions du dépôt. Ne partagez pas un compte GitHub ni un mot de passe ; accordez uniquement l’accès nécessaire au dépôt.

@@ -1,5 +1,5 @@
 // =========================================================
-// Senan Shop — interactions du site
+// Senan Crochet — interactions du site
 // =========================================================
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -42,7 +42,6 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ----- Réalisations publiées via Pages CMS ----- */
-  const statutPublications = document.getElementById('statut-publications');
   const filtrePublications = document.querySelector('[data-filtre="nouvelles-creations"]');
 
   function creerCartePublication(creation) {
@@ -101,6 +100,10 @@ document.addEventListener('DOMContentLoaded', () => {
   async function chargerPublications() {
     try {
       const reponse = await fetch(new URL('content/creations.json', document.baseURI), { cache: 'no-cache' });
+      if (reponse.status === 404) {
+        filtrePublications.hidden = true;
+        return;
+      }
       if (!reponse.ok) {
         throw new Error(`Chargement des publications impossible (HTTP ${reponse.status})`);
       }
@@ -129,7 +132,6 @@ document.addEventListener('DOMContentLoaded', () => {
       filtrePublications.hidden = creations.length === 0;
     } catch (erreur) {
       console.error('Erreur lors du chargement des nouvelles réalisations :', erreur);
-      statutPublications.textContent = 'Les nouvelles réalisations ne peuvent pas être chargées pour le moment.';
     }
   }
 
