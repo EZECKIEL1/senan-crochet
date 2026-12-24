@@ -689,34 +689,32 @@ section { padding: 90px 0; }
 }
 
 .pied .reseaux a {
-  width: 36px;
-  height: 36px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
-  background: var(--creme-carte);
-  border: 1px solid var(--ligne);
+  background: #1877F2;
+  border: 1px solid #1877F2;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.2s ease, border-color 0.2s ease;
+  box-shadow: 0 6px 16px rgba(24, 119, 242, 0.28);
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 
 .pied .reseaux a:hover {
-  background: var(--terracotta);
-  border-color: var(--terracotta);
-}
-
-.pied .reseaux a:hover svg path {
-  fill: #fff;
+  background: #0E5FC2;
+  border-color: #0E5FC2;
+  box-shadow: 0 8px 20px rgba(24, 119, 242, 0.36);
+  transform: translateY(-2px);
 }
 
 .pied .reseaux svg {
-  width: 17px;
-  height: 17px;
+  width: 25px;
+  height: 25px;
 }
 
 .pied .reseaux svg path {
-  fill: var(--encre);
-  transition: fill 0.2s ease;
+  fill: #fff;
 }
 
 /* ---------- Lightbox ---------- */
